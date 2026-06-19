@@ -1,0 +1,22 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.war
+*.ear
+*.jar
+*.zip
+*.tar.gz
+*.rar
+
+# log files
+*.log
+
+# IDE settings
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+bin/
